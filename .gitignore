@@ -3,3 +3,7 @@ __pycache__/
 *.pyc
 uploads/*
 !uploads/.gitkeep
+
+*.pdf
+*.docx
+rendered_resume/
