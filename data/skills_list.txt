@@ -1,0 +1,31 @@
+python
+java
+c
+c++
+html
+css
+javascript
+typescript
+sql
+mysql
+mongodb
+flask
+django
+react
+node.js
+express
+machine learning
+data analysis
+pandas
+numpy
+scikit-learn
+tensorflow
+git
+github
+api
+rest api
+tailwind css
+communication
+leadership
+problem solving
+teamwork

@@ -1,0 +1,138 @@
+{
+  "software_developer": [
+    "python",
+    "java",
+    "html",
+    "css",
+    "javascript",
+    "sql",
+    "git",
+    "github",
+    "api",
+    "problem solving"
+  ],
+  "data_analyst": [
+    "python",
+    "sql",
+    "data analysis",
+    "pandas",
+    "numpy",
+    "excel",
+    "machine learning",
+    "communication"
+  ],
+  "web_developer": [
+    "html",
+    "css",
+    "javascript",
+    "react",
+    "node.js",
+    "flask",
+    "django",
+    "tailwind css",
+    "git"
+  ],
+  "frontend_developer": [
+    "html",
+    "css",
+    "javascript",
+    "typescript",
+    "react",
+    "tailwind css",
+    "git",
+    "github",
+    "communication"
+  ],
+  "backend_developer": [
+    "python",
+    "java",
+    "flask",
+    "django",
+    "node.js",
+    "express",
+    "sql",
+    "mysql",
+    "mongodb",
+    "api",
+    "rest api",
+    "git"
+  ],
+  "full_stack_developer": [
+    "html",
+    "css",
+    "javascript",
+    "react",
+    "node.js",
+    "python",
+    "flask",
+    "sql",
+    "mongodb",
+    "api",
+    "git",
+    "github"
+  ],
+  "machine_learning_engineer": [
+    "python",
+    "machine learning",
+    "data analysis",
+    "pandas",
+    "numpy",
+    "scikit-learn",
+    "tensorflow",
+    "sql",
+    "git",
+    "problem solving"
+  ],
+  "data_scientist": [
+    "python",
+    "sql",
+    "machine learning",
+    "data analysis",
+    "pandas",
+    "numpy",
+    "scikit-learn",
+    "tensorflow",
+    "communication",
+    "problem solving"
+  ],
+  "python_developer": [
+    "python",
+    "flask",
+    "django",
+    "sql",
+    "mysql",
+    "api",
+    "rest api",
+    "git",
+    "github",
+    "problem solving"
+  ],
+  "java_developer": [
+    "java",
+    "sql",
+    "mysql",
+    "api",
+    "rest api",
+    "git",
+    "github",
+    "problem solving",
+    "teamwork"
+  ],
+  "ui_ux_designer": [
+    "html",
+    "css",
+    "communication",
+    "problem solving",
+    "teamwork",
+    "leadership"
+  ],
+  "devops_engineer": [
+    "python",
+    "git",
+    "github",
+    "api",
+    "sql",
+    "problem solving",
+    "teamwork"
+  ]
+}

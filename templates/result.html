@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume Analysis Result</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="min-h-screen bg-slate-100 text-slate-900">
+  <main class="mx-auto max-w-6xl px-6 py-10">
+    <div class="mb-8 flex flex-col justify-between gap-4 md:flex-row md:items-end">
+      <div>
+        <p class="text-sm font-semibold uppercase tracking-wide text-orange-600">Analysis Result</p>
+        <h1 class="mt-2 text-3xl font-bold text-slate-950">ATS Report for {{ result.filename }}</h1>
+        <p class="mt-2 text-slate-600">Target role: {{ result.target_role }}</p>
+      </div>
+      <a href="{{ url_for('index') }}" class="inline-flex rounded-md bg-slate-900 px-4 py-2 text-sm font-semibold text-white hover:bg-slate-700">Analyse Another</a>
+    </div>
+
+    <section class="grid gap-5 md:grid-cols-[0.8fr_1.2fr]">
+      <div class="rounded-lg bg-white p-6 shadow-sm">
+        <p class="text-sm font-medium text-slate-500">ATS Score</p>
+        <div class="mt-4 flex items-end gap-2">
+          <span class="text-6xl font-bold text-orange-600">{{ result.ats_score }}</span>
+          <span class="pb-2 text-xl font-semibold text-slate-500">/ 100</span>
+        </div>
+        <div class="mt-6 space-y-3">
+          {% for label, value in result.score_breakdown.items() %}
+            {% if label != "total" %}
+              <div>
+                <div class="mb-1 flex justify-between text-sm">
+                  <span class="capitalize text-slate-600">{{ label }}</span>
+                  <span class="font-semibold">{{ value }}</span>
+                </div>
+                <div class="h-2 rounded-full bg-slate-100">
+                  <div class="h-2 rounded-full bg-orange-500" style="width: {{ value }}%;"></div>
+                </div>
+              </div>
+            {% endif %}
+          {% endfor %}
+        </div>
+      </div>
+
+      <div class="grid gap-5 md:grid-cols-2">
+        <div class="rounded-lg bg-white p-6 shadow-sm">
+          <h2 class="font-semibold">Matched Role Skills</h2>
+          <div class="mt-4 flex flex-wrap gap-2">
+            {% for skill in result.matched_role_skills %}
+              <span class="rounded-full bg-emerald-50 px-3 py-1 text-sm font-medium text-emerald-700">{{ skill }}</span>
+            {% else %}
+              <p class="text-sm text-slate-500">No target-role skills found.</p>
+            {% endfor %}
+          </div>
+        </div>
+
+        <div class="rounded-lg bg-white p-6 shadow-sm">
+          <h2 class="font-semibold">Missing Skills</h2>
+          <div class="mt-4 flex flex-wrap gap-2">
+            {% for skill in result.missing_skills %}
+              <span class="rounded-full bg-red-50 px-3 py-1 text-sm font-medium text-red-700">{{ skill }}</span>
+            {% else %}
+              <p class="text-sm text-slate-500">No major missing target skills.</p>
+            {% endfor %}
+          </div>
+        </div>
+
+        <div class="rounded-lg bg-white p-6 shadow-sm">
+          <h2 class="font-semibold">Sections Found</h2>
+          <ul class="mt-4 space-y-2 text-sm text-slate-600">
+            {% for section in result.sections.present %}
+              <li class="capitalize">✓ {{ section }}</li>
+            {% endfor %}
+          </ul>
+        </div>
+
+        <div class="rounded-lg bg-white p-6 shadow-sm">
+          <h2 class="font-semibold">Suggestions</h2>
+          <ul class="mt-4 space-y-3 text-sm leading-6 text-slate-600">
+            {% for suggestion in result.suggestions %}
+              <li>{{ suggestion }}</li>
+            {% endfor %}
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
